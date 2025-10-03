@@ -53,18 +53,27 @@ python build_index.py
 ##  Структура проекта
 
 ask.py - основной скрипт: поиск + генерация ответа через Ollama
+
 build_index.py - построение эмбеддингов и индекса по .md файлам
+
 requirements.txt - список зависимостей
+
 indices/ - готовый индекс (embeddings.npy и meta.jsonl)
+
 data/wiki/ - база исходных Markdown-документов
+
 README.md - инструкция по запуску и описание проекта.
 
 ## Используемые технологии
 
 SentenceTransformers (intfloat/multilingual-e5-small) - построение эмбеддингов
+
 BM25 (rank-bm25) - лексический поиск
+
 RRF (Reciprocal Rank Fusion) - объединение результатов поиска.
+
 Ollama (модель gemma:7b-instruct) - генерация ответа.
+
 Вспомогательные библиотеки: numpy, requests, rich, tqdm, orjson, markdown-it-py.
 
 
