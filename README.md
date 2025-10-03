@@ -20,8 +20,11 @@ pip install -r requirements.txt
 ```
 
 ### 2. Установка Ollama
+
+Скачать Ollama с оффициального сайта:
 https://ollama.com/
 
+Загружаем модель в терминале
 ```bash
 ollama pull gemma:7b-instruct
 ```
